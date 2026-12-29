@@ -1,0 +1,2 @@
+# Original work and limits
+Pairing Proof Lab is independent educational software. Princeton's publicly available Algorithms AssignmentProblem documentation informed only the conceptual definition. All actual source, fabricated matrices, artwork and narrative are original; no Princeton code or copyrighted teaching materials copied. No actual hiring, allocation, pricing, financial, medical, physical use, commercial service, audio, license grant, release or registry publication.
