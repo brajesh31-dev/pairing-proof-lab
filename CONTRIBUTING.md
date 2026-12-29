@@ -1,0 +1,2 @@
+# Contributing
+Keep examples fabricated anonymous token matrices, not real people, hiring, allocation, pricing, finance, medical or physical decisions. Preserve exact min/max objective, tie counting, lexicographic witness and independent brute oracle; update real SVG browser assertions when behavior changes. Keep native controls, text receipts and limitations. Run model and browser tests before proposing changes. No release/license authority implied.
