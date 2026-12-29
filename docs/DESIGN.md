@@ -1,0 +1,3 @@
+# Educational visual design
+Indigo, pale parchment and amber frame anonymous row/column tokens and mathematical witnesses. Original cover and four SVG puzzle diagrams are calculated from fixed synthetic matrices; the mark is separately authored. Each puzzle card leads directly to a working lab.
+The bench separates native editable draft matrix and objective from exact applied sum, ties and chosen column sequence. SVG edges represent actual row/column pairing; selected applied matrix and cost table show the same witness in text. Narrow layouts stack; number inputs remain bounded. No photography, third-party design assets or real-world personnel allocation.
