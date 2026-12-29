@@ -1,0 +1,4 @@
+# Small assignment contract
+The four fixed puzzles are square 3×3 or4×4 matrices of integer0–9. Unknown keys normalize to Amber; mode is min or max. Matrix edits normalize finite numbers by rounding and clamping to0…9. Invalid shape restores base matrix. All rows and columns are anonymous synthetic tokens.
+Memoized state (row,used-column mask) returns best value, tie count and witness suffix. Terminal is value0, ties1, empty witness. For every available column in increasing order, combine its cost and optimal tail; replace on better objective, add ties on equal. The first optimum remains lexicographically first. Time O(n²2^n), bounded small n.
+Independent oracle enumerates all n^n tuples, retains permutations and sorts by objective; lexicographic tuple generation with stable sort gives first witness. Compare exact total, tied-optimum count and witness for original/single bounded edits plus all binary 3×3 matrices. No actual allocation or decision system.
